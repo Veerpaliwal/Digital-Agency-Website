@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Digital Agency</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+   <div class="cursor"></div>
+  <!-- Navbar -->
+
+  <nav>
+
+    <h1>Digital Agency</h1>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+      ☰
+    </div>
+
+    <ul id="menu">
+
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+
+    </ul>
+
+    <div class="search-box">
+
+    <input
+     type="text"
+     placeholder="Search...">
+
+     <button>🔍</button>
+
+    </div>
+     <button onclick="darkMode()">🌙</button>
+  </nav>
+
+  <!-- Hero Section -->
+
+<section class="hero">
+
+  <video autoplay muted loop playsinline>
+
+    <source
+    src="https://videos.pexels.com/video-files/3129957/3129957-uhd_2560_1440_25fps.mp4"
+    type="video/mp4">
+
+  </video>
+
+  <div class="hero-content">
+
+    <h2>
+      <span id="typing"></span>
+    </h2>
+
+    <p>
+      We build fast and responsive websites
+      for your business.
+    </p>
+
+    <button>
+      Get Started
+    </button>
+
+  </div>
+
+</section>
+
+  <!-- Image Slider -->
+
+<section class="slider">
+
+  <img id="slideImage"
+  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+  alt="">
+
+</section>
+<!-- Counter Section -->
+
+<section class="counter-section">
+
+  <div class="counter-box">
+
+    <h2 class="counter" data-target="500">
+      0
+    </h2>
+
+    <p>Happy Clients</p>
+
+  </div>
+
+  <div class="counter-box">
+
+    <h2 class="counter" data-target="120">
+      0
+    </h2>
+
+    <p>Projects Completed</p>
+
+  </div>
+
+  <div class="counter-box">
+
+    <h2 class="counter" data-target="10">
+      0
+    </h2>
+
+    <p>Years Experience</p>
+
+  </div>
+
+</section>
+
+<!-- Pricing Section -->
+
+<section class="pricing">
+
+  <h2>Our Pricing</h2>
+
+  <div class="pricing-container">
+
+    <div class="price-card">
+
+      <h3>Basic</h3>
+
+      <h1>₹999</h1>
+
+      <p>1 Page Website</p>
+      <p>Responsive Design</p>
+      <p>Basic Support</p>
+
+      <button>Choose Plan</button>
+
+    </div>
+
+    <div class="price-card premium">
+
+      <h3>Premium</h3>
+
+      <h1>₹4999</h1>
+
+      <p>5 Page Website</p>
+      <p>Modern UI</p>
+      <p>Fast Support</p>
+
+      <button>Choose Plan</button>
+
+    </div>
+
+    <div class="price-card">
+
+      <h3>Business</h3>
+
+      <h1>₹9999</h1>
+
+      <p>Full Website</p>
+      <p>SEO Optimized</p>
+      <p>24/7 Support</p>
+
+      <button>Choose Plan</button>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FAQ Section -->
+
+<section class="faq">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-box">
+
+    <div class="question" onclick="toggleFaq(this)">
+
+      <h3>How long does a website take?</h3>
+
+    </div>
+
+    <div class="answer">
+
+      <p>
+        Usually 2-7 days depending on the project.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="faq-box">
+
+    <div class="question" onclick="toggleFaq(this)">
+
+      <h3>Do you create responsive websites?</h3>
+
+    </div>
+
+    <div class="answer">
+
+      <p>
+        Yes, all websites are mobile friendly.
+      </p>
+
+    </div>
+
+  </div>
+
+  <div class="faq-box">
+
+    <div class="question" onclick="toggleFaq(this)">
+
+      <h3>Do you provide support?</h3>
+
+    </div>
+
+    <div class="answer">
+
+      <p>
+        Yes, we provide full support after delivery.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Portfolio Section -->
+
+<section class="portfolio">
+
+  <h2>Our Projects</h2>
+
+  <div class="portfolio-container">
+
+    <div class="portfolio-card">
+
+      <img
+      src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+      alt="">
+
+      <h3>Business Website</h3>
+
+    </div>
+
+    <div class="portfolio-card">
+
+      <img
+      src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3"
+      alt="">
+
+      <h3>Ecommerce Store</h3>
+
+    </div>
+
+    <div class="portfolio-card">
+
+      <img
+      src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d"
+      alt="">
+
+      <h3>Agency Landing Page</h3>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Services -->
+
+  <section class="services">
+
+    <h2>Our Services</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+
+        <h3>Web Design</h3>
+
+        <p>
+          Modern and responsive design.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>Development</h3>
+
+        <p>
+          Fast and secure websites.
+        </p>
+
+      </div>
+
+      <div class="card">
+
+        <h3>SEO</h3>
+
+        <p>
+          Improve your Google ranking.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Testimonials -->
+
+<section class="testimonials">
+
+  <h2>What Our Clients Say</h2>
+
+  <div class="testimonial-container">
+
+    <div class="testimonial-card">
+
+      <p>
+        "Amazing website design and great support!"
+      </p>
+
+      <h4>- Rahul Sharma</h4>
+
+    </div>
+
+    <div class="testimonial-card">
+
+      <p>
+        "Very professional and fast service."
+      </p>
+
+      <h4>- Priya Verma</h4>
+
+    </div>
+
+    <div class="testimonial-card">
+
+      <p>
+        "Highly recommended for business websites."
+      </p>
+
+      <h4>- Aman Patel</h4>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- Contact Section -->
+
+  <section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendMessage(event)">
+
+  <input
+    type="text"
+    id="name"
+    placeholder="Enter Your Name">
+
+  <input
+    type="email"
+    id="email"
+    placeholder="Enter Your Email">
+
+  <textarea
+    id="message"
+    placeholder="Your Message"></textarea>
+
+  <button type="submit">
+    Send Message
+  </button>
+
+</form>
+
+  </section>
+  <!-- Footer -->
+
+  <footer>
+
+    <p>© 2026 Digital Agency</p>
+
+  </footer>
+
+    <!-- Top Button -->
+
+<button id="topBtn" onclick="topFunction()">
+  ⬆
+</button>
+
+<div class="social-icons">
+
+  <a href="#">
+    <i class="fab fa-facebook-f"></i>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="#">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</div>
+
+  <script src="script.js"></script>
+</body>
+<!-- Loader -->
+
+<div id="loader">
+
+  <div class="spinner"></div>
+
+</div>
+</html>
